@@ -255,3 +255,10 @@ After wiki updates:
 ## Evolution
 
 Update this schema as the project's needs change. It's a living document.
+
+
+## Project evidence discipline
+
+Read [Sources](Project-Sources) and [Current differences](Current-Script-Differences). Distinguish explicit user definitions, present code and prior assistant reports. Cite conversation turn IDs or script sections for methodological claims. Never label maximum Z as biological onset time; never infer light cycles from the plotting origin.
+
+See also: [Home](Home_crc-mosquito-projects), [Index](index_crc-mosquito-projects).

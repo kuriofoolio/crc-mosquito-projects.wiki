@@ -1,0 +1,51 @@
+{
+  "inspected_on": "2026-11-26",
+  "head": "ecd5243a24b476d86ac13b802c47126638d2af16",
+  "files": [
+    {
+      "path": "create_actogram.R",
+      "sha256": "2f0c898ce42240e3955e2b641ab322ec59b57673af599832d2222d1682e175f2",
+      "lines": 723
+    },
+    {
+      "path": "create_violin_plot.R",
+      "sha256": "31e97d37add95e63a5d3e25a57ed4912c231c8acb89028dea590b26940f3adfe",
+      "lines": 564
+    },
+    {
+      "path": "create_z_plot.R",
+      "sha256": "aab37194493dd504ec0acdcb9d7406b9e6dd106db7fc8574764ad7e9c90aa2eb",
+      "lines": 433
+    },
+    {
+      "path": "create_offset_plot.R",
+      "sha256": "27ecfef720ffa417335578a27e0bae4f54f0c768a1de3463883eee763549dae2",
+      "lines": 248
+    },
+    {
+      "path": "create_first_hour_avg.R",
+      "sha256": "5f84c5e8af645ad02800be54417638b887231bbea7a0412fb5776df21c1b426c",
+      "lines": 755
+    },
+    {
+      "path": "mosquito_sex_specific_activity_summaries.R",
+      "sha256": "e875564f801747fc1160fc50c7c78607e5e1bdf54165125995962223d956610c",
+      "lines": 214
+    },
+    {
+      "path": "numeric_check.R",
+      "sha256": "98843232bb88aa08c5555ba3137e73f0fee2d705ceee1d498a64a4efa71e262b",
+      "lines": 36
+    },
+    {
+      "path": "generated_by_codex/monitor20/generate.R",
+      "sha256": "db9de9be9058495192124f03a20dd4b3d6bbe2a61a219b0cfd1922753714eb92",
+      "lines": 59
+    },
+    {
+      "path": "generated_by_codex/monitor20/README.txt",
+      "sha256": "5789cc4e59f06d430532a82bcb4c1a8b17fabb504f98accf7a6ed580933b864c",
+      "lines": 18
+    }
+  ]
+}
